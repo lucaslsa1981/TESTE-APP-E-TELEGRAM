@@ -1,6 +1,6 @@
-// Portal DRA/PCCE – service worker do app instalável (v1 – 21/12/2026)
+// TESTE - Portal DRA/PCCE – service worker do app instalável (v1 – 21/12/2026)
 // Guarda apenas a página de abertura e os ícones. Nenhum dado do Portal é guardado.
-var CACHE = 'portal-dra-v1';
+var CACHE = 'teste-dra-v1';
 var ARQS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
             './icon-maskable-512.png', './apple-touch-icon.png', './favicon.png'];
 

@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "DRA/PCCE - Portal de Aplicativos Integrados",
-  "short_name": "Portal DRA",
-  "description": "Acesso pelo celular ao Portal de Aplicativos Integrados do Departamento de Recuperação de Ativos da Polícia Civil do Ceará.",
+  "name": "TESTE - DRA/PCCE - Portal de Aplicativos Integrados",
+  "short_name": "TESTE DRA",
+  "description": "VERSÃO DE TESTE. Acesso pelo celular ao Portal de Aplicativos Integrados do Departamento de Recuperação de Ativos da Polícia Civil do Ceará.",
   "lang": "pt-BR",
   "dir": "ltr",
   "start_url": "./?origem=app",

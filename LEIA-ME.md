@@ -1,4 +1,6 @@
-# App Portal DRA/PCCE – iPhone e Android (app instalável)
+# TESTE – App Portal DRA/PCCE (versão de teste)
+
+Versão de teste publicada em lucaslsa1981.github.io/TESTE-APP-E-TELEGRAM. Nomes, ícone (faixa TESTE) e cache (teste-dra-v1) próprios de teste; os nomes definitivos ficam reservados para a versão oficial.
 
 Versão 1 – 21/12/2026. O app abre o Portal (Apps Script) em tela cheia, com o ícone DRA na tela inicial do celular. Ele não guarda dados: login Google, senha do Portal e permissões continuam como estão.
 

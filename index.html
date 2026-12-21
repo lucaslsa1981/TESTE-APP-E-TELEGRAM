@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Portal DRA/PCCE</title>
-<meta name="description" content="DRA/PCCE - Portal de Aplicativos Integrados · acesso pelo celular">
+<title>TESTE - Portal DRA/PCCE</title>
+<meta name="description" content="TESTE - DRA/PCCE - Portal de Aplicativos Integrados · acesso pelo celular">
 <meta name="theme-color" content="#415964">
 <meta name="robots" content="noindex, nofollow">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Portal DRA">
+<meta name="apple-mobile-web-app-title" content="TESTE DRA">
 <style>
 :root{--az:#415964;--az2:#2f434c;--ou:#bba65b;--tx:#1f2a30;--mu:#667780;--fd:#f3f5f6;--bd:#d9dfe2}
 *{box-sizing:border-box}
@@ -50,7 +50,7 @@ ol li{margin:7px 0;line-height:1.4}
 <!-- Abertura no app instalado -->
 <div class="splash oculto" id="splash">
   <img src="icon-192.png" alt="">
-  <div class="t">DRA/PCCE<br>Portal de Aplicativos Integrados</div>
+  <div class="t">TESTE<br>DRA/PCCE - Portal de Aplicativos Integrados</div>
   <div class="roda" id="roda"></div>
   <div class="m" id="spMsg">Abrindo o Portal…</div>
   <a class="btn o oculto" id="spBtn" href="#">Abrir o Portal</a>
@@ -58,13 +58,13 @@ ol li{margin:7px 0;line-height:1.4}
 
 <!-- Página de instalação (navegador) -->
 <div class="topo">
-  <img src="icon-192.png" alt="Ícone do app Portal DRA">
-  <h1>Portal DRA/PCCE</h1>
-  <p>POLÍCIA CIVIL DO ESTADO DO CEARÁ · DEPARTAMENTO DE RECUPERAÇÃO DE ATIVOS</p>
+  <img src="icon-192.png" alt="Ícone do app TESTE DRA">
+  <h1>TESTE - Portal DRA/PCCE</h1>
+  <p>VERSÃO DE TESTE · POLÍCIA CIVIL DO ESTADO DO CEARÁ · DEPARTAMENTO DE RECUPERAÇÃO DE ATIVOS</p>
 </div>
 <main>
   <div class="card" id="cInstalar">
-    <h2>Instalar o app no celular</h2>
+    <h2>Instalar o app de teste no celular</h2>
     <button class="btn o oculto" id="btInstalar" type="button">📲 Instalar o app</button>
 
     <div id="pAndroid">
@@ -72,7 +72,7 @@ ol li{margin:7px 0;line-height:1.4}
       <ol>
         <li>Toque no menu <span class="ic">⋮</span> (canto superior direito).</li>
         <li>Toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li>
-        <li>Confirme em <b>Instalar</b>. O ícone <b>Portal DRA</b> aparece na tela inicial.</li>
+        <li>Confirme em <b>Instalar</b>. O ícone <b>TESTE DRA</b> aparece na tela inicial.</li>
       </ol>
     </div>
 
@@ -81,7 +81,7 @@ ol li{margin:7px 0;line-height:1.4}
       <ol>
         <li>Toque em <b>Compartilhar</b> <span class="ic">⬆︎</span> (barra inferior do Safari; no Chrome, no alto à direita).</li>
         <li>Role e toque em <b>Adicionar à Tela de Início</b>.</li>
-        <li>Mantenha o nome <b>Portal DRA</b> e toque em <b>Adicionar</b>.</li>
+        <li>Mantenha o nome <b>TESTE DRA</b> e toque em <b>Adicionar</b>.</li>
       </ol>
     </div>
   </div>
@@ -89,7 +89,7 @@ ol li{margin:7px 0;line-height:1.4}
   <div class="card">
     <h2>Primeiro acesso</h2>
     <ol>
-      <li>Abra o ícone <b>Portal DRA</b>.</li>
+      <li>Abra o ícone <b>TESTE DRA</b>.</li>
       <li>Entre com a <b>conta Google cadastrada pelo gestor</b> (na primeira vez o Google pede o login).</li>
       <li>Digite a <b>senha do Portal</b>. Na primeira vez, o próprio Portal pede para criá-la.</li>
     </ol>
@@ -97,7 +97,7 @@ ol li{margin:7px 0;line-height:1.4}
     <a class="btn s" id="lkPortal" href="#" rel="noopener">Abrir o Portal no navegador</a>
   </div>
 
-  <p class="rodape">DRA/PCCE – acesso restrito a usuários autorizados pelo gestor do Portal.<br>Este app apenas abre o Portal; nenhum dado fica guardado nele.</p>
+  <p class="rodape">VERSÃO DE TESTE – DRA/PCCE – acesso restrito a usuários autorizados pelo gestor do Portal.<br>Este app apenas abre o Portal; nenhum dado fica guardado nele.</p>
 </main>
 
 <script>
@@ -133,7 +133,7 @@ ol li{margin:7px 0;line-height:1.4}
     pedido.userChoice.finally(function(){ pedido = null; $('btInstalar').classList.add('oculto'); });
   });
   window.addEventListener('appinstalled', function(){
-    $('cInstalar').innerHTML = '<h2>App instalado ✔</h2><p class="nota">Abra o ícone <b>Portal DRA</b> na tela inicial.</p>';
+    $('cInstalar').innerHTML = '<h2>App instalado ✔</h2><p class="nota">Abra o ícone <b>TESTE DRA</b> na tela inicial.</p>';
   });
 
   // Aberto pelo ícone (app instalado): vai direto ao Portal
