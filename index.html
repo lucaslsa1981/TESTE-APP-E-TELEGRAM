@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portal DRA/PCCE</title>
+<meta name="description" content="DRA/PCCE - Portal de Aplicativos Integrados · acesso pelo celular">
+<meta name="theme-color" content="#415964">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Portal DRA">
+<style>
+:root{--az:#415964;--az2:#2f434c;--ou:#bba65b;--tx:#1f2a30;--mu:#667780;--fd:#f3f5f6;--bd:#d9dfe2}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--fd);color:var(--tx);font-size:15px;-webkit-text-size-adjust:100%}
+.topo{background:linear-gradient(180deg,var(--az),var(--az2));color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 22px;border-bottom:4px solid var(--ou);text-align:center}
+.topo img{width:76px;height:76px;border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.topo h1{font-size:19px;margin:12px 0 4px;letter-spacing:.2px}
+.topo p{margin:0;font-size:12px;opacity:.85;letter-spacing:.3px}
+main{max-width:520px;margin:0 auto;padding:18px 16px calc(28px + env(safe-area-inset-bottom))}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.card h2{font-size:15px;margin:0 0 10px;color:var(--az)}
+.btn{display:block;width:100%;border:0;border-radius:10px;padding:14px;font:700 16px/1.2 inherit;font-family:inherit;text-align:center;text-decoration:none;cursor:pointer;min-height:48px}
+.btn.p{background:var(--az);color:#fff}
+.btn.o{background:var(--ou);color:var(--az2)}
+.btn.s{background:#fff;color:var(--az);border:1px solid var(--az);margin-top:10px}
+ol{margin:6px 0 0;padding-left:20px}
+ol li{margin:7px 0;line-height:1.4}
+.ic{display:inline-block;min-width:22px;text-align:center;font-weight:700;color:var(--az)}
+.nota{font-size:12.5px;color:var(--mu);line-height:1.45}
+.oculto{display:none!important}
+.splash{position:fixed;inset:0;background:linear-gradient(180deg,var(--az),var(--az2));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;z-index:9}
+.splash img{width:110px;height:110px;border-radius:24px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.splash .t{font-weight:700;font-size:17px}
+.splash .m{font-size:13px;opacity:.85}
+.splash .btn{max-width:300px}
+.roda{width:28px;height:28px;border:3px solid rgba(255,255,255,.3);border-top-color:var(--ou);border-radius:50%;animation:g 1s linear infinite}
+@keyframes g{to{transform:rotate(360deg)}}
+.rodape{text-align:center;font-size:11px;color:var(--mu);margin-top:18px;line-height:1.5}
+</style>
+</head>
+<body>
+
+<!-- Abertura no app instalado -->
+<div class="splash oculto" id="splash">
+  <img src="icon-192.png" alt="">
+  <div class="t">DRA/PCCE<br>Portal de Aplicativos Integrados</div>
+  <div class="roda" id="roda"></div>
+  <div class="m" id="spMsg">Abrindo o Portal…</div>
+  <a class="btn o oculto" id="spBtn" href="#">Abrir o Portal</a>
+</div>
+
+<!-- Página de instalação (navegador) -->
+<div class="topo">
+  <img src="icon-192.png" alt="Ícone do app Portal DRA">
+  <h1>Portal DRA/PCCE</h1>
+  <p>POLÍCIA CIVIL DO ESTADO DO CEARÁ · DEPARTAMENTO DE RECUPERAÇÃO DE ATIVOS</p>
+</div>
+<main>
+  <div class="card" id="cInstalar">
+    <h2>Instalar o app no celular</h2>
+    <button class="btn o oculto" id="btInstalar" type="button">📲 Instalar o app</button>
+
+    <div id="pAndroid">
+      <p class="nota" id="nAndroid">No Android, use o <b>Chrome</b>:</p>
+      <ol>
+        <li>Toque no menu <span class="ic">⋮</span> (canto superior direito).</li>
+        <li>Toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li>
+        <li>Confirme em <b>Instalar</b>. O ícone <b>Portal DRA</b> aparece na tela inicial.</li>
+      </ol>
+    </div>
+
+    <div id="pIos" class="oculto">
+      <p class="nota" id="nIos">No iPhone, use o <b>Safari</b> (ou o Chrome, no iOS 16.4 ou superior):</p>
+      <ol>
+        <li>Toque em <b>Compartilhar</b> <span class="ic">⬆︎</span> (barra inferior do Safari; no Chrome, no alto à direita).</li>
+        <li>Role e toque em <b>Adicionar à Tela de Início</b>.</li>
+        <li>Mantenha o nome <b>Portal DRA</b> e toque em <b>Adicionar</b>.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Primeiro acesso</h2>
+    <ol>
+      <li>Abra o ícone <b>Portal DRA</b>.</li>
+      <li>Entre com a <b>conta Google cadastrada pelo gestor</b> (na primeira vez o Google pede o login).</li>
+      <li>Digite a <b>senha do Portal</b>. Na primeira vez, o próprio Portal pede para criá-la.</li>
+    </ol>
+    <p class="nota">Se aparecer erro de acesso do Google, saia das outras contas Google do navegador e entre só com a conta cadastrada.</p>
+    <a class="btn s" id="lkPortal" href="#" rel="noopener">Abrir o Portal no navegador</a>
+  </div>
+
+  <p class="rodape">DRA/PCCE – acesso restrito a usuários autorizados pelo gestor do Portal.<br>Este app apenas abre o Portal; nenhum dado fica guardado nele.</p>
+</main>
+
+<script>
+(function(){
+  // Endereço oficial do Portal (implantação do Apps Script)
+  var PORTAL = 'https://script.google.com/macros/s/AKfycbxM2zcjpZeH2Mrp8dsoJCUam2YF-i-nJF2WNB4Yrzo2Nh16Biac2m5JlxeDnVxYb0bt/exec';
+
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var instalado = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  var $ = function(id){ return document.getElementById(id); };
+
+  $('lkPortal').href = PORTAL;
+  $('spBtn').href = PORTAL;
+
+  if (ios) { $('pIos').classList.remove('oculto'); $('pAndroid').classList.add('oculto'); }
+
+  // Service worker: necessário para o app ser instalável
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+  }
+
+  // Android/Chrome: botão próprio de instalação
+  var pedido = null;
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); pedido = e;
+    $('btInstalar').classList.remove('oculto');
+    $('nAndroid').textContent = 'Ou, pelo menu do Chrome:';
+  });
+  $('btInstalar').addEventListener('click', function(){
+    if (!pedido) return;
+    pedido.prompt();
+    pedido.userChoice.finally(function(){ pedido = null; $('btInstalar').classList.add('oculto'); });
+  });
+  window.addEventListener('appinstalled', function(){
+    $('cInstalar').innerHTML = '<h2>App instalado ✔</h2><p class="nota">Abra o ícone <b>Portal DRA</b> na tela inicial.</p>';
+  });
+
+  // Aberto pelo ícone (app instalado): vai direto ao Portal
+  function abrir(){
+    if (!navigator.onLine) {
+      $('roda').classList.add('oculto');
+      $('spMsg').textContent = 'Sem conexão com a internet. Conecte-se e toque em "Abrir o Portal".';
+      $('spBtn').classList.remove('oculto');
+      return;
+    }
+    $('spMsg').textContent = 'Abrindo o Portal…';
+    location.replace(PORTAL);
+    setTimeout(function(){ $('spBtn').classList.remove('oculto'); }, 4000);
+  }
+  if (instalado) {
+    $('splash').classList.remove('oculto');
+    abrir();
+    window.addEventListener('online', abrir);
+    // ao voltar ao app (iOS mantém a página), reabre o Portal
+    window.addEventListener('pageshow', function(e){ if (e.persisted) abrir(); });
+  }
+})();
+</script>
+</body>
+</html>
